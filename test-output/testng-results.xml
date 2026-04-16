@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-13T11:44:12 IST" name="Default suite" finished-at="2026-04-13T11:44:55 IST" duration-ms="42458">
+    <groups>
+    </groups>
+    <test started-at="2026-04-13T11:44:12 IST" name="Default test" finished-at="2026-04-13T11:44:55 IST" duration-ms="42458">
+      <class name="Tests.TrivagoTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:12 IST" name="setUp" finished-at="2026-04-13T11:44:34 IST" duration-ms="21873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDestination(java.lang.String)[pri:1, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:34 IST" name="testDestination" data-provider="place" finished-at="2026-04-13T11:44:36 IST" duration-ms="1569" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mumbai]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDestination -->
+        <test-method signature="testDateSelection()[pri:2, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:36 IST" name="testDateSelection" finished-at="2026-04-13T11:44:38 IST" duration-ms="2116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDateSelection -->
+        <test-method signature="testGuestSelection()[pri:3, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:38 IST" name="testGuestSelection" finished-at="2026-04-13T11:44:39 IST" duration-ms="988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGuestSelection -->
+        <test-method signature="testSortByRating()[pri:4, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:39 IST" name="testSortByRating" finished-at="2026-04-13T11:44:45 IST" duration-ms="6169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortByRating -->
+        <test-method signature="testRatingsInDescendingOrder()[pri:5, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:45 IST" name="testRatingsInDescendingOrder" finished-at="2026-04-13T11:44:49 IST" duration-ms="3784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRatingsInDescendingOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TrivagoTest@5aa9e4eb]" started-at="2026-04-13T11:44:49 IST" name="tearDown" finished-at="2026-04-13T11:44:55 IST" duration-ms="5825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TrivagoTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
